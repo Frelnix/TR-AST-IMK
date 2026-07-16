@@ -249,7 +249,6 @@ footer {
     text-align: center;
 }
 
-/* Modal Overlay */
 .modal-overlay {
     position: fixed;
     top: 0;
@@ -264,7 +263,6 @@ footer {
     backdrop-filter: blur(2px);
 }
 
-/* Language Modal */
 .language-modal {
     background-color: white;
     width: 340px;
@@ -358,7 +356,6 @@ footer {
     transform: translateX(-50%) scale(1.02);
 }
 
-/* Login Modal */
 .login-modal {
     background-color: white;
     width: 450px;
@@ -491,7 +488,6 @@ footer {
     height: 24px;
 }
 
-/* Destination Dropdown */
 .destination-dropdown {
     display: none;
     position: absolute;
@@ -526,7 +522,6 @@ footer {
     background-color: #fce8e8;
 }
 
-/* Message Box */
 .message-box-overlay {
     position: fixed;
     top: 0;
@@ -567,7 +562,6 @@ footer {
     font-weight: bold;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
     .search-box {
         grid-template-columns: 1fr;
